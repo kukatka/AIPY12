@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AIPY/AIPY.vcxproj" Id="fe1440f1-972c-4e63-8d4a-25e82667e82b" />
+</Solution>
